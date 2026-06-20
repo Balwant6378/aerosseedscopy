@@ -18,6 +18,8 @@ const Navbar = () => {
     { name: 'about', path: PATH_DASHBOARD.aboutUs },
     { name: 'contact', path: PATH_DASHBOARD.contactUs },
   ];
+  console.log(location);
+  // console.log(navigate)
 
   const toggleLang = () => {
     setLang(lang === 'en' ? 'hi' : 'en');
@@ -34,7 +36,8 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
         {/* LOGO */}
         <div
-          onClick={() => navigate(PATH_DASHBOARD.home)}
+          onClick={() => navigate(PATH_DASHBOARD.home) }
+          
           className="flex items-center cursor-pointer"
         >
           <img src={APP_IMAGE.logo} className="h-6" alt="" />

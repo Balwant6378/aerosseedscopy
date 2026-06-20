@@ -1,4 +1,4 @@
-const CLIENT_WHATSAPP_NUMBER = '919329202018';
+const CLIENT_WHATSAPP_NUMBER = '6378127900';
 
 type WhatsAppOptions = {
   message: string;
